@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Hub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Game Hub</h1>
+        <p>Choose a game to play:</p>
+        <div class="games">
+            <a href="{{ url_for('guess_number') }}" class="game-link">Guess the Number</a>
+            <a href="{{ url_for('rock_paper_scissors') }}" class="game-link">Rock Paper Scissors</a>
+            <a href="{{ url_for('hangman') }}" class="game-link">Hangman</a>
+            <a href="{{ url_for('fibonacci') }}" class="game-link">Fibonacci Guess</a>
+            <a href="{{ url_for('tetris') }}" class="game-link">Tetris</a>
+        </div>
+    </div>
+</body>
+</html>
